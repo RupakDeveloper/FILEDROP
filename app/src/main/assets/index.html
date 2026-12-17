@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src data:">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="shimmer" hidden>
+  <div class="sk sk-title"></div><div class="sk sk-hero"></div>
+  <div class="sk-row"><div class="sk sk-tile"></div><div class="sk sk-tile"></div></div>
+  <div class="sk sk-line"></div><div class="sk sk-line"></div><div class="sk sk-line"></div>
+</div>
+<main id="view"></main>
+<nav id="dock" hidden>
+  <i id="tube"></i>
+  <button data-go="home" data-icon="home"><span>Home</span></button>
+  <button data-go="send" data-icon="send"><span>Send</span></button>
+  <button data-go="receive" data-icon="receive"><span>Receive</span></button>
+  <button data-go="files" data-icon="folder"><span>Files</span></button>
+  <button data-go="settings" data-icon="settings"><span>Settings</span></button>
+</nav>
+<div id="modal" hidden><div id="sheet"></div></div>
+<div id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
