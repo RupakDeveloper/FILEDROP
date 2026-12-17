@@ -9,7 +9,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - uses: android-actions/setup-android@v3
+      - run: echo Using preinstalled Android SDK
       - name: Transfer engine checks
         run: |
           mkdir -p /tmp/check
